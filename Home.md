@@ -2,4 +2,9 @@
 
 ## False Profits User Guide
 
-The user guide is not hosted with the Wiki but is available from [README.md](README.md)
+- Accounts
+  - [Sign up for a new user account](user-sign-up)
+  - [Sign in to an existing user account](user-sign-in)
+  - [Sign out from a device](user-sign-out)
+  - [Reset trading account balance](account-reset)
+  - [Delete user account](user-delete)
