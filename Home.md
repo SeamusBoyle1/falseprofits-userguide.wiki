@@ -2,6 +2,7 @@
 
 ## False Profits User Guide
 
+### Guides
 - Accounts
   - [Sign up for a new user account](user-sign-up)
   - [Sign in to an existing user account](user-sign-in)
@@ -11,3 +12,21 @@
   - [Delete user account](user-delete)
 - Quotes
   - [Lookup a stock quote](quotes-quote-lookup)
+
+### Reference
+- [Navigation drawer](ui-navigation-drawer)
+- [App bar](ui-app-bar)
+- Quotes
+    - [Quote](ui-quote)
+    - [Portfolio](ui-portfolio)
+    - [Watchlist](ui-watchlist)
+    - Charts
+        - [Fullscreen chart](ui-chart-fullscreen)
+        - [Price prediction chart](ui-chart-price-prediction)
+	- Trading
+		- [Order ticket](ui-order-ticket)
+- [Leaderboard](ui-leaderboard)
+- [Transactions](ui-transactions)
+- [Profile](ui-profile)
+- [Sign Out](ui-sign-out)
+- [About](ui-about)
