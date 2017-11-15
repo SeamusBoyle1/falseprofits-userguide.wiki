@@ -9,3 +9,5 @@
   - [View or edit my profile](user-profile)
   - [Reset trading account balance](account-reset)
   - [Delete user account](user-delete)
+- Quotes
+  - [Lookup a stock quote](quotes-quote-lookup)
