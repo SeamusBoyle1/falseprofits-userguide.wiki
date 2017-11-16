@@ -1,6 +1,6 @@
 # Navigation drawer
 
-[[images/reference/ui-navigation-drawer.png|Navigation drawer]]
+[[images/reference/ui-navigation-drawer.png|alt=Navigation drawer]]
 
 The navigation drawer slides in from the left and contains the navigation destinations for the app.
 
