@@ -39,3 +39,14 @@
 - [Profile](ui-profile)
 - [Sign Out](ui-sign-out)
 - [About](ui-about)
+
+## False Profits Development Guide
+
+- Building False Profits from source
+  - [Get the source code](dev-source-get)
+  - [Get the build dependencies](dev-source-deps)
+  - [Building on Windows desktop](dev-windows-build)
+  - [Building on Mac desktop](dev-mac-build)
+  - [Building on Linux desktop](dev-linux-build)
+  - [Building on Android desktop](dev-android-build)
+  - [Building on iOS desktop](dev-ios-build)
