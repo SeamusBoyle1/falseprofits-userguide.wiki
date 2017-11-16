@@ -3,6 +3,8 @@
 ## False Profits User Guide
 
 ### Guides
+- Installation
+  - [Download False Profits](install-downloads.md)
 - Accounts
   - [Sign up for a new user account](user-sign-up)
   - [Sign in to an existing user account](user-sign-in)
