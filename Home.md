@@ -15,6 +15,8 @@
   - [View a price chart](charts-price-candlestick)
 	- [View your watchlist](watchlist-view)
 	- [Add or remove watchlist symbols ](watchlist-symbols)
+- Portfolio
+	- [View your portfolio and share holdings](portfolio-view)
 
 ### Reference
 - [Navigation drawer](ui-navigation-drawer)
