@@ -1,5 +1,7 @@
 # App bar
 
+[[images/reference/ui-app-bar.png|App bar]]
+
 The app bar is a special kind of toolbar that contains a navigation button on the left, a title in the middle, and actions on the right. Less used actions may be accessible from an overflow menu to the right of the actions.
 
 ## Navigation button
