@@ -18,6 +18,7 @@
 - Portfolio
 	- [View your portfolio and share holdings](portfolio-view)
 	- [View your transaction history](portfolio-transactions)
+	- [Buy and sell shares](trading-market-order)
 
 ### Reference
 - [Navigation drawer](ui-navigation-drawer)
