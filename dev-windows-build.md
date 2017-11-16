@@ -3,7 +3,7 @@
 ## Building from the command line
 
 1. First get the source code (see [Get the source code](dev-source-get))
-2. These steps assume you cloned in to the directory `C:\working\falseprofits`
+2. These steps assume you cloned into the directory `C:\working\falseprofits`
 3. Change to source dir: `cd C:\working\falseprofits`
 4. Execute the script below
 
