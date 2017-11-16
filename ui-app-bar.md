@@ -8,7 +8,7 @@ The navigation button will either be an Up button (showing an arrow pointing lef
 
 ## Title text
 
-The title text will normally show the title of the section you are currently viewing, but if may also show the app name or title of the contents you are viewing.
+The title text will normally show the title of the section you are currently viewing, but it may also show the app name or title of the contents you are viewing.
 
 ## Action buttons
 
