@@ -17,6 +17,7 @@
 	- [Add or remove watchlist symbols ](watchlist-symbols)
 - Portfolio
 	- [View your portfolio and share holdings](portfolio-view)
+	- [View your transaction history](portfolio-transactions)
 
 ### Reference
 - [Navigation drawer](ui-navigation-drawer)
