@@ -13,14 +13,14 @@
 - Quotes
   - [Lookup a stock quote](quotes-quote-lookup)
   - [View a price chart](charts-price-candlestick)
-	- [View your watchlist](watchlist-view)
-	- [Add or remove watchlist symbols ](watchlist-symbols)
+  - [View your watchlist](watchlist-view)
+  - [Add or remove watchlist symbols ](watchlist-symbols)
 - Portfolio
-	- [View your portfolio and share holdings](portfolio-view)
-	- [View your transaction history](portfolio-transactions)
-	- [Buy and sell shares](trading-market-order)
+  - [View your portfolio and share holdings](portfolio-view)
+  - [View your transaction history](portfolio-transactions)
+  - [Buy and sell shares](trading-market-order)
 - Leaderboard
-	- [View the leaderboard](leaderboard-view)
+  - [View the leaderboard](leaderboard-view)
 
 ### Reference
 - [Navigation drawer](ui-navigation-drawer)
@@ -29,11 +29,11 @@
     - [Quote](ui-quote)
     - [Portfolio](ui-portfolio)
     - [Watchlist](ui-watchlist)
-    - Charts
-        - [Fullscreen chart](ui-chart-fullscreen)
-        - [Price prediction chart](ui-chart-price-prediction)
-	- Trading
-		- [Order ticket](ui-order-ticket)
+  - Charts
+    - [Fullscreen chart](ui-chart-fullscreen)
+    - [Price prediction chart](ui-chart-price-prediction)
+  - Trading
+    - [Order ticket](ui-order-ticket)
 - [Leaderboard](ui-leaderboard)
 - [Transactions](ui-transactions)
 - [Profile](ui-profile)
