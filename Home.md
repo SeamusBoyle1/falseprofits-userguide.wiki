@@ -12,6 +12,7 @@
   - [Delete user account](user-delete)
 - Quotes
   - [Lookup a stock quote](quotes-quote-lookup)
+  - [View a price chart](charts-price-candlestick)
 
 ### Reference
 - [Navigation drawer](ui-navigation-drawer)
