@@ -19,6 +19,8 @@
 	- [View your portfolio and share holdings](portfolio-view)
 	- [View your transaction history](portfolio-transactions)
 	- [Buy and sell shares](trading-market-order)
+- Leaderboard
+	- [View the leaderboard](leaderboard-view)
 
 ### Reference
 - [Navigation drawer](ui-navigation-drawer)
