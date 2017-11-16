@@ -13,6 +13,8 @@
 - Quotes
   - [Lookup a stock quote](quotes-quote-lookup)
   - [View a price chart](charts-price-candlestick)
+	- [View your watchlist](watchlist-view)
+	- [Add or remove watchlist symbols ](watchlist-symbols)
 
 ### Reference
 - [Navigation drawer](ui-navigation-drawer)
