@@ -11,7 +11,7 @@
   - [Reset trading account balance](account-reset)
   - [Delete user account](user-delete)
 - Quotes
-  - [Lookup a stock quote](quotes-quote-lookup)
+  - [Look up a stock quote](quotes-quote-lookup)
   - [View a price chart](charts-price-candlestick)
   - [View your watchlist](watchlist-view)
   - [Add or remove watchlist symbols ](watchlist-symbols)
