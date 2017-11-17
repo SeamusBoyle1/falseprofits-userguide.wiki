@@ -1,6 +1,10 @@
 # App bar
 
-[[images/reference/ui-app-bar.png|alt=App bar]]
+<img src="images/reference/ui-app-bar.png" alt="App bar" width="59%" />
+
+1. The menu or up button location
+2. The title location
+3. The actions location
 
 The app bar is a special kind of toolbar that contains a navigation button on the left, a title in the middle, and actions on the right. Less used actions may be accessible from an overflow menu to the right of the actions.
 
