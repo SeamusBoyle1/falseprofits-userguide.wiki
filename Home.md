@@ -52,3 +52,5 @@
   - [Building on Linux desktop](dev-linux-build)
   - [Building on Android desktop](dev-android-build)
   - [Building on iOS desktop](dev-ios-build)
+- Code coverage
+  - [Create coverage reports on Linux](dev-coverage)
