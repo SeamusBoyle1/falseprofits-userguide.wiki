@@ -1,6 +1,10 @@
 # Navigation drawer
 
-[[images/reference/ui-navigation-drawer.png|alt=Navigation drawer]]
+<img src="images/reference/ui-navigation-drawer.png" alt="Navigation drawer" width="50%"/>
+
+1. The current user signed is displayed
+2. The navigation drawer
+3. Outside the navigation drawer
 
 The navigation drawer slides in from the left and contains the navigation destinations for the app.
 
