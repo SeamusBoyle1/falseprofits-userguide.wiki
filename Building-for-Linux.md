@@ -1,5 +1,3 @@
-# Building for Linux
-
 ## Build from the command line (bash)
 
 The source code includes a script to build False Profits, this script only works with a Git cloned source directory not an archived (zip file) release.
