@@ -13,7 +13,7 @@ This script outputs a zip file that can be deployed another Windows computer.
 
 The script assumes you have `7z` on your path (from 7zip) to create the zip file. You may need to customize the paths in the first section of variables to point to the directories you installed the dependencies into.
 
-```batch
+```cmd
 set BOOST_ROOT=C:\Libraries\boost_1_64_0
 set QTDIR=C:\Qt\5.9.1\msvc2017_64
 set VCVARS_BAT=C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\vcvars64.bat
