@@ -1,5 +1,3 @@
-# Portfolio screen
-
 <img src="images/reference/ui-portfolio.png" alt="Portfolio screen" width="59%" />
 
 1. Switch between portfolio and watchlist
