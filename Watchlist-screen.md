@@ -1,5 +1,3 @@
-# Watchlist screen
-
 <img src="images/reference/ui-watchlist.png" alt="Watchlist screen" width="59%" />
 
 1. Share symbol
