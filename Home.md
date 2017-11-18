@@ -6,7 +6,7 @@ Available online at https://github.com/SeamusBoyle1/falseprofits-userguide/wiki
 
 ### Guides
 - Installation
-  - [Download False Profits](install-downloads)
+  - [Download False Profits](Download-False-Profits)
 - Accounts
   - [Sign up for a new user account](user-sign-up)
   - [Sign in to an existing user account](user-sign-in)
