@@ -1,4 +1,4 @@
-## False Profits User Guide
+## [False Profits User Guide](False-Profits-User-Guide)
 
 ### Guides
 - Installation
@@ -40,7 +40,7 @@
 - [Sign Out](Sign-out-screen)
 - [About](About-screen)
 
-## False Profits Development Guide
+## [False Profits Development Guide](False-Profits-Development-Guide)
 
 - Building False Profits from source
   - [Get the source code](Get-the-source-code)
