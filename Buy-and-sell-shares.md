@@ -1,5 +1,3 @@
-# Buy and sell shares
-
 ## Buy and sell using an order ticket
 
 1. To buy or sell using an order ticket you first need to look up a quote (see [Lookup a stock quote](quotes-quote-lookup))
