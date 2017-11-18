@@ -1,5 +1,3 @@
-# Sign out
-
 To sign out you must already be [signed in](user-sign-in).
 
 1. Open the navigational drawer (see [Navigation Drawer](ui-navigation-drawer))
