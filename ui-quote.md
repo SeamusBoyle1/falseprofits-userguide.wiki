@@ -2,6 +2,7 @@
 
 ### Summary section
 <img src="images/reference/ui-quote-summary.png" alt="Quote screen summary section" width="59%" />
+
 1. Share symbol
 2. Company name
 3. Industry of the company
@@ -16,10 +17,11 @@
 12. Last time the quotes data was retrieved from the server
 
 ### Key stats section
-<img src="images/reference/ui-quote-key-stats.png" alt="Quote screen key statistics section width="59%" />
+<img src="images/reference/ui-quote-key-stats.png" alt="Quote screen key statistics section" width="59%" />
 
 ### News section
-<img src="images/reference/ui-quote-news.png" alt="Quote screen news section width="59%" />
+<img src="images/reference/ui-quote-news.png" alt="Quote screen news section" width="59%" />
+
 1. Time when the news article was published
 2. Link to article, opens in system browser
 3. Article headline
