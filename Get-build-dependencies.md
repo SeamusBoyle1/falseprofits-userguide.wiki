@@ -1,5 +1,3 @@
-# Build dependencies
-
 ## Dependencies for all platforms
 
 - [Qt 5.9](https://www1.qt.io/download-open-source/), with QtCharts module
