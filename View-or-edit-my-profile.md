@@ -1,5 +1,3 @@
-# View or edit my profile
-
 1. Open the navigational drawer (see [Navigation Drawer](ui-navigation-drawer))
 2. Select `Profile`
 3. If all you want to do is view your profile you are done, otherwise
