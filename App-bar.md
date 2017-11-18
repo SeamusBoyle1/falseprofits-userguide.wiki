@@ -1,5 +1,3 @@
-# App bar
-
 <img src="images/reference/ui-app-bar.png" alt="App bar" width="59%" />
 
 1. The navigation (menu or up button) location
