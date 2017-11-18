@@ -1,5 +1,3 @@
-# Transactions screen
-
 <img src="images/reference/ui-transactions.png" alt="Transactions screen" width="59%" />
 
 1. Local time of the transaction
