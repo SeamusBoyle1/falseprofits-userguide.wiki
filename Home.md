@@ -2,6 +2,8 @@
 
 ## False Profits User Guide
 
+Available online at https://github.com/SeamusBoyle1/falseprofits-userguide/wiki
+
 ### Guides
 - Installation
   - [Download False Profits](install-downloads)
@@ -43,6 +45,8 @@
 - [About](ui-about)
 
 ## False Profits Development Guide
+
+Available online at https://github.com/SeamusBoyle1/falseprofits-userguide/wiki
 
 - Building False Profits from source
   - [Get the source code](dev-source-get)
