@@ -1,5 +1,3 @@
-# Create coverage reports on Linux
-
 The script `scripts/gen-gcov-html.sh` is used to generate html code coverage report using LCOV.
 
 To use compile False Profits using `qmake` with `CONFIG+=gcov` arg, build and run
