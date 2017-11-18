@@ -8,7 +8,7 @@ The app bar is a special kind of toolbar that contains a navigation button on th
 
 ## Navigation button
 
-The navigation button will either be an Up button (showing an arrow pointing left, or up), or a menu button. The Up button navigation you to a previously viewed page. The menu button will open the [navigation drawer](ui-navigation-drawer).
+The navigation button will either be an Up button (showing an arrow pointing left, or up), or a menu button. The Up button navigation you to a previously viewed page. The menu button will open the [navigation drawer](Navigation-drawer).
 
 ## Title text
 

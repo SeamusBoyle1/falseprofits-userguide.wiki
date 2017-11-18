@@ -1,3 +1,3 @@
-1. Open the navigational drawer (see [Navigation Drawer](ui-navigation-drawer))
+1. Open the navigational drawer (see [Navigation Drawer](Navigation-drawer))
 2. Select `Leaderboard`
-3. See [Leaderboard](ui-leaderboard) reference page for an overview
+3. See [Leaderboard](Leaderboard-screen) reference page for an overview

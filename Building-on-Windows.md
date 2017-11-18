@@ -1,6 +1,6 @@
 ## Building from the command line
 
-1. First get the source code (see [Get the source code](dev-source-get))
+1. First get the source code (see [Get the source code](Get-the-source-code))
 2. These steps assume you cloned into the directory `C:\working\falseprofits`
 3. Change to source dir: `cd C:\working\falseprofits`
 4. Execute the script below

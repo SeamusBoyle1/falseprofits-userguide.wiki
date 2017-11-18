@@ -7,7 +7,7 @@ The source code includes a script to build False Profits, this script only works
 1. At the bash prompt switch to the parent directory where you want the source to be downloaded to, eg: `mkdir ~/working && cd ~/working`
 2. Clone the source repo: `git clone https://github.com/programmingproject1-org/falseprofits.git && cd falseprofits`
 3. Since the False Profits repo uses the Git Flow branching model you can checkout the most release version or a past version, use `git tag --list` to list all the versions, and `git checkout <tag>` if you want a specific version.
-4. If you actually want to build the source you will need some additional 3rd-party libraries and tools (see [Get the build dependencies](dev-source-deps))
+4. If you actually want to build the source you will need some additional 3rd-party libraries and tools (see [Get the build dependencies](Get-build-dependencies))
 5. Refer to the platform-specific guides on how to build from source
 
 ## Git branching
