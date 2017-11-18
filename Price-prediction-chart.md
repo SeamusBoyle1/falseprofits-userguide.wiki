@@ -1,0 +1,1 @@
+<img src="images/reference/ui-chart-price-prediction.png" alt="Price prediction chart" width="59%" />
