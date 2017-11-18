@@ -42,8 +42,6 @@
 
 ## False Profits Development Guide
 
-Available online at https://github.com/SeamusBoyle1/falseprofits-userguide/wiki
-
 - Building False Profits from source
   - [Get the source code](dev-source-get)
   - [Get the build dependencies](dev-source-deps)
