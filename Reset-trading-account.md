@@ -1,5 +1,3 @@
-# Reset trading account
-
 1. Open the navigational drawer (see [Navigation Drawer](ui-navigation-drawer))
 2. Select `Profile`
 3. From the [app bar](ui-app-bar) open the overflow menu
