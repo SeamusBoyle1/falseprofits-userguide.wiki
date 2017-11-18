@@ -1,3 +1,1 @@
-# Download False Profits
-
 False Profits can be downloaded from the GitHub [Releases](https://github.com/programmingproject1-org/falseprofits/releases) page. Downloads are available for Windows 64-bit, Mac, and Android. You can get the iOS version from the [App Store](https://itunes.apple.com/au/app/false-profits/id1299521294?mt=8). You can also build from source (see *Building False Profits from source* section in [Home](Home)).
