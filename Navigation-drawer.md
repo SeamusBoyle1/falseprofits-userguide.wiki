@@ -1,5 +1,3 @@
-# Navigation drawer
-
 <img src="images/reference/ui-navigation-drawer.png" alt="Navigation drawer" width="59%"/>
 
 1. The current user signed is displayed
