@@ -1,5 +1,3 @@
-# Quote screen
-
 ### Summary section
 <img src="images/reference/ui-quote-summary.png" alt="Quote screen summary section" width="59%" />
 
