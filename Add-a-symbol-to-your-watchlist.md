@@ -1,5 +1,3 @@
-# Add a symbol to your watchlist
-
 ## Add or remove symbol using stars on the quotes screen
 
 1. To add a symbol from the quotes screen you first need to look up a quote (see [Lookup a stock quote](quotes-quote-lookup))
