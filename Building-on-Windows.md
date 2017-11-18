@@ -1,5 +1,3 @@
-# Building on Windows
-
 ## Building from the command line
 
 1. First get the source code (see [Get the source code](dev-source-get))
