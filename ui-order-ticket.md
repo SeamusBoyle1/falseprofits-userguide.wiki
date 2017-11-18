@@ -1,6 +1,6 @@
 # Order ticket screen
 
-<img src="images/reference/ui-order-ticket.png alt="Order ticket screen" width="59%" />
+<img src="images/reference/ui-order-ticket.png" alt="Order ticket screen" width="59%" />
 
 1. Buy or sell order selection
 2. Share symbol to buy or sell
