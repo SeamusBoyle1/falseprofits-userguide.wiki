@@ -1,5 +1,3 @@
-# Get the source code
-
 The source code for False Profits is hosted on [GitHub](https://github.com/programmingproject1-org/falseprofits).
 You can download a tagged release from the [Releases](https://github.com/programmingproject1-org/falseprofits/releases) page, or you can clone the source repository using Git.
 
