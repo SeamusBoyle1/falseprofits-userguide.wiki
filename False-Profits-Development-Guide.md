@@ -6,7 +6,7 @@ Available online at https://github.com/SeamusBoyle1/falseprofits-userguide/wiki
   - [Building on Windows desktop](Building-on-Windows)
   - [Building on Mac desktop](Building-for-Mac)
   - [Building on Linux desktop](Building-for-Linux)
-  - [Building on Android desktop](Build-for-Android)
-  - [Building on iOS desktop](Build-for-iOS)
+  - [Building for Android](Build-for-Android)
+  - [Building for iOS](Build-for-iOS)
 - Code coverage
   - [Create coverage reports on Linux](Create-coverage-reports-on-Linux)
