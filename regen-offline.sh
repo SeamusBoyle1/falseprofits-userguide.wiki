@@ -15,11 +15,15 @@ function make_pdf() {
   HTML_FILENAME="$OUTPUT_PREFIX-"$GIT_DESCRIBE".html"
   PDF_FILENAME="$OUTPUT_PREFIX-"$GIT_DESCRIBE".pdf"
 
+  # Generate two times, one with CSS to fix sidebar width
+  # one without sidebar width for the PDF version
   rm -rf documentation.html
-  gwtc --css style-additional.css --title "$DOC_TITLE" --toc "$TOC_FILE" . || exit 1
+  gwtc --title "$DOC_TITLE" --toc "$TOC_FILE" . || exit 1
   mv documentation.html "$HTML_FILENAME" || exit 1
   wkhtmltopdf "$HTML_FILENAME" "$PDF_FILENAME" || exit 1
   echo Made PDF: "$PDF_FILENAME"
+  gwtc --css style-additional.css --title "$DOC_TITLE" --toc "$TOC_FILE" . || exit 1
+  mv documentation.html "$HTML_FILENAME" || exit 1
 }
 
 TMP_TOC="tempToc.$$.md"
