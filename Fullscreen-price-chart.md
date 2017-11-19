@@ -1,3 +1,5 @@
+The fullscreen chart screen displays a line or candlestick chart displaying a shares prices history over a specified range. To view a hourly chart select the 1MO range.
+
 ![Line price chart](images/reference/ui-chart-price-line.png)
 ![Candlestick price chart](images/reference/ui-chart-price-candle.png)
 

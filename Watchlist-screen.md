@@ -1,3 +1,5 @@
+The watchlist displays last price and day change values. You can customise the symbols shown in the list.
+
 ![Watchlist screen](images/reference/ui-watchlist.png)
 
 1. Share symbol

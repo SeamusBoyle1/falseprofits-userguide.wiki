@@ -1,3 +1,5 @@
+The order ticket allows buying and selling of shares at current market prices.
+
 ![Order ticket screen](images/reference/ui-order-ticket.png)
 
 1. Buy or sell order selection

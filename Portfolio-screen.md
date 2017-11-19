@@ -1,3 +1,5 @@
+The portfolio screen displays your current share holdings, your profit and loss, the total value of your portfolio and the free cash you have available for new trades. You can also close positions from this screen.
+
 ![Portfolio screen](images/reference/ui-portfolio.png)
 
 1. Switch between portfolio and watchlist

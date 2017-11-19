@@ -1,4 +1,7 @@
 ### Summary section
+
+The summary section displays a last trade price, change, percent change, and a price line chart.
+
 ![Quote screen summary section](images/reference/ui-quote-summary.png)
 
 1. Share symbol
@@ -15,9 +18,15 @@
 12. Last time the quotes data was retrieved from the server
 
 ### Key stats section
+
+The key statistics section displays financial ratios, dividends, and other values based on price history.
+
 ![Quote screen key statistics section](images/reference/ui-quote-key-stats.png)
 
 ### News section
+
+The news section displays recent news headlines related to the currently selected share.
+
 ![Quote screen news section](images/reference/ui-quote-news.png)
 
 1. Time when the news article was published
