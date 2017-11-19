@@ -1,4 +1,4 @@
-<img src="images/reference/ui-portfolio.png" alt="Portfolio screen" width="59%" />
+![Portfolio screen](images/reference/ui-portfolio.png)
 
 1. Switch between portfolio and watchlist
 2. Quantity of shares held

@@ -1,4 +1,4 @@
-<img src="images/reference/ui-watchlist.png" alt="Watchlist screen" width="59%" />
+![Watchlist screen](images/reference/ui-watchlist.png)
 
 1. Share symbol
 2. Company name

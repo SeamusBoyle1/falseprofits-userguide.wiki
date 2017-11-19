@@ -1,1 +1,1 @@
-<img src="images/reference/ui-leaderboard.png" alt="Leaderboard screen" width="59%" />
+![Leaderboard screen](images/reference/ui-leaderboard.png)

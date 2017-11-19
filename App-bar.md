@@ -1,4 +1,4 @@
-<img src="images/reference/ui-app-bar.png" alt="App bar" width="59%" />
+![App bar](images/reference/ui-app-bar.png)
 
 1. The navigation (menu or up button) location
 2. The title location

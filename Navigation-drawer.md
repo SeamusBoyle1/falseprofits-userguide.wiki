@@ -1,4 +1,4 @@
-<img src="images/reference/ui-navigation-drawer.png" alt="Navigation drawer" width="59%"/>
+![Navigation drawer](images/reference/ui-navigation-drawer.png)
 
 1. The current user signed is displayed
 2. The navigation drawer

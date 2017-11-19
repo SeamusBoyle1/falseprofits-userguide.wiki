@@ -1,5 +1,5 @@
-<img src="images/reference/ui-chart-price-line.png" alt="Line price chart" width="59%" />
-<img src="images/reference/ui-chart-price-candle.png" alt="Candlestick price chart" width="59%" />
+![Line price chart](images/reference/ui-chart-price-line.png)
+![Candlestick price chart](images/reference/ui-chart-price-candle.png)
 
 1. Summary bar shows; symbol, interval, last interval OHLC values
 2. Price axis (y-axis)

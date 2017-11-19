@@ -1,4 +1,4 @@
-<img src="images/reference/ui-transactions.png" alt="Transactions screen" width="59%" />
+![Transactions screen](images/reference/ui-transactions.png)
 
 1. Local time of the transaction
 2. Transaction memo

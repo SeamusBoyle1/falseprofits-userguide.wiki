@@ -1,1 +1,1 @@
-<img src="images/reference/ui-sign-out.png" alt="Sign out screen" width="59%" />
+![Sign out screen](images/reference/ui-sign-out.png)

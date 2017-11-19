@@ -18,11 +18,11 @@ function make_pdf() {
   # Generate two times, one with CSS to fix sidebar width
   # one without sidebar width for the PDF version
   rm -rf documentation.html
-  gwtc --title "$DOC_TITLE" --toc "$TOC_FILE" . || exit 1
+  gwtc --css style-additional-pdf.css --title "$DOC_TITLE" --toc "$TOC_FILE" . || exit 1
   mv documentation.html "$HTML_FILENAME" || exit 1
   wkhtmltopdf "$HTML_FILENAME" "$PDF_FILENAME" || exit 1
   echo Made PDF: "$PDF_FILENAME"
-  gwtc --css style-additional.css --title "$DOC_TITLE" --toc "$TOC_FILE" . || exit 1
+  gwtc --css style-additional-html.css --title "$DOC_TITLE" --toc "$TOC_FILE" . || exit 1
   mv documentation.html "$HTML_FILENAME" || exit 1
 }
 
