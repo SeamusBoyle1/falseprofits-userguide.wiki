@@ -11,3 +11,4 @@ The fullscreen chart screen displays a line or candlestick chart displaying a sh
 6. Watermark, shows; symbol, interval
 7. Chart date range selection buttons
 8. Chart type; candle or line
+9. Candlestick price series
