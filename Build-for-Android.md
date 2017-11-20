@@ -1,3 +1,5 @@
+The app requires an ARMv7 or x86 device with Android v4.1/”Jelly Bean” (API level 16) or any later version, this covers 98.6% of all Android devices as reported by Google (https://developer.android.com/about/dashboards/index.html, August 8, 2017). The app pre-build binaries are built using android-sdk-build-tools -26, android-ndk-r10e (gcc-4.9), OpenSSL 1.0.2l, and Qt 5.9.1 (official binaries).
+
 ## Build on Linux from the command line (bash)
 
 The source code includes a script to build False Profits, this script only works with a Git cloned source directory not an archived (zip file) release.
