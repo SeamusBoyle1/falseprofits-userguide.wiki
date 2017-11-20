@@ -14,10 +14,12 @@ The source code includes a script to build False Profits, this script only works
 
 ### git flow config
 
-     [gitflow "prefix"]
-     feature = feature/
-     bugfix = bugfix/
-     release = release/
-     hotfix = hotfix/
-     support = support/
-     versiontag = v
+```ini
+[gitflow "prefix"]
+    feature = feature/
+    bugfix = bugfix/
+    release = release/
+    hotfix = hotfix/
+    support = support/
+    versiontag = v
+```
