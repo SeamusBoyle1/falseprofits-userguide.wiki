@@ -12,6 +12,8 @@ The source code includes a script to build False Profits, this script only works
 
 ## Git branching
 
+False Profits app repo using the [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
+
 ### git flow config
 
 ```ini
