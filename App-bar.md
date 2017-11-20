@@ -21,6 +21,6 @@ Related actions for the page you are viewing can be accessed or performed using 
 - ![](images/reference/icons/arrow_back@2x.png)&nbsp;&nbsp;Up button (yes it is a back arrow), goes up the navigation stack
 - ![](images/reference/icons/filter_list@2x.png)&nbsp;&nbsp;Filter list
 - ![](images/reference/icons/menu@2x.png)&nbsp;&nbsp;Open the navigation drawer
-- ![](images/reference/icons/more_vert@2x.png)&nbsp;&nbsp;Contains additional actions
+- ![](images/reference/icons/more_vert@2x.png)&nbsp;&nbsp;Contains additional actions, opens the overflow menu
 - ![](images/reference/icons/refresh@2x.png)&nbsp;&nbsp;Refresh
 - ![](images/reference/icons/search@2x.png)&nbsp;&nbsp;Search
