@@ -4,8 +4,8 @@ Available online at https://github.com/SeamusBoyle1/falseprofits-userguide/wiki
 
 ## Overview
 
-False Profits is a list based application, most of the data displayed in the screens if provided by subclasses of [QAbstractItemModel](http://doc.qt.io/qt-5/qabstractitemmodel.html) and displayed in a QML [ListView(http://doc.qt.io/qt-5/qml-qtquick-listview.html) with custom QtQuick Controls 2 [ItemDelegate](https://doc.qt.io/qt-5/qml-qtquick-controls2-itemdelegate.html).
+False Profits is a list based application, most of the data displayed in the screens if provided by subclasses of [QAbstractItemModel](http://doc.qt.io/qt-5/qabstractitemmodel.html) and displayed in a QML [ListView](http://doc.qt.io/qt-5/qml-qtquick-listview.html) with custom QtQuick Controls 2 [ItemDelegate](https://doc.qt.io/qt-5/qml-qtquick-controls2-itemdelegate.html).
 
 ![Architectural diagram](images/dev-reference/architechtural-diagram.png)
 
-All network access and JSON parsing is performed in c++ using [QNetworkAccessManager](http://doc.qt.io/qt-5/qnetworkaccessmanager.html).
+All network access and JSON parsing is performed in C++ using [QNetworkAccessManager](http://doc.qt.io/qt-5/qnetworkaccessmanager.html).
