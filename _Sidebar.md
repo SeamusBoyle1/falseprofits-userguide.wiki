@@ -1,6 +1,8 @@
 ## [False Profits User Guide](False-Profits-User-Guide)
 
 ### Guides
+
+- [Introduction](Introduction)
 - Installation
   - [Download False Profits](Download-False-Profits)
 - Accounts
