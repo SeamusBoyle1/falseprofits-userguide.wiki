@@ -1,3 +1,7 @@
 img {
     width: 59%;
 }
+
+.page {
+    page-break-before: always;
+}
