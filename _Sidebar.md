@@ -42,6 +42,7 @@
 
 ## [False Profits Development Guide](False-Profits-Development-Guide)
 
+- [Introduction](Developer-introduction)
 - Building False Profits from source
   - [Get the source code](Get-the-source-code)
   - [Get the build dependencies](Get-build-dependencies)
